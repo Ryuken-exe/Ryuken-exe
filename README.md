@@ -43,11 +43,15 @@ print(me.motto)
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python and R"/>
+<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python, Go and R"/>
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" alt="PostgreSQL and MySQL"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" alt="PostgreSQL, MySQL and Supabase"/>
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux&theme=dark" alt="AWS, GCP, Docker and Linux"/>
 
 </div>
 
