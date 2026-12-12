@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:08080f,45:2e1065,100:8b5cf6&text=RY%C5%A0KEN&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=%E9%BE%8D%E6%8B%B3%20%E2%80%A2%20Learn.%20Build.%20Evolve.&descSize=16&descAlignY=59&descColor=c4b5fd&animation=fadeIn" width="100%" alt="Ryūken — Learn, Build, Evolve" />
@@ -43,7 +44,7 @@ print(me.motto)
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python, Go and R"/>
+<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python and R"/>
 
 ### Databases
 
@@ -51,7 +52,7 @@ print(me.motto)
 
 ### Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux&theme=dark" alt="AWS, GCP, Docker and Linux"/>
+<img src="https://skillicons.dev/icons?i=azure,docker,linux&theme=dark" alt="Microsoft Azure, Docker and Linux"/>
 
 </div>
 
